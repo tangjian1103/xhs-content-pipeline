@@ -1,0 +1,20 @@
+{
+  "name": "xhs-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小红书运营一条龙 —— 搜索 / 爆款分析 / 标题 / 正文 / 封面图集",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "mcp": "node scripts/start-mcp.js",
+    "mcp:headless": "node scripts/start-mcp.js --headless",
+    "login": "node scripts/get-qrcode.js",
+    "wait-login": "node scripts/wait-login.js",
+    "check": "node scripts/selfcheck.js",
+    "verify": "node scripts/verify-real.js",
+    "download:mcp": "node scripts/download-mcp.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
