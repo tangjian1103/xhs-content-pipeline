@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小红书内容助手</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">小红书</span><span class="title">内容助手</span></div>
+  <div class="state"><span class="led" id="led"></span><span id="stateText">等待操作</span></div>
+</header>
+
+<main class="wrap">
+  <section class="card" id="searchCard">
+    <div class="card-head">
+      <h2>参考笔记</h2>
+      <span class="meta" id="searchMeta">还没有搜索</span>
+    </div>
+    <div class="notes" id="notes"><p class="empty">在对话里让 AI 助手搜索小红书笔记</p></div>
+  </section>
+
+  <section class="card" id="resultCard">
+    <div class="card-head">
+      <h2>生成结果</h2>
+      <span class="meta" id="resultMeta"></span>
+    </div>
+    <div id="result">
+      <p class="empty">还没有生成内容</p>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="/app.js"></script>
+</body>
+</html>
